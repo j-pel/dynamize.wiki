@@ -1,4 +1,4 @@
-#adjust.js wiki
+#Presenting adjust.js wiki
 
 The aim of this project is to collect small, independient and self contained javascript tools to provide specific functionality to web applications.
 
