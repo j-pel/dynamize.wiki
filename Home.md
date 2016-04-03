@@ -4,7 +4,7 @@ The aim of this project is to collect small, independient and self contained jav
 
 In normal conditions, the tools are going to work well in any HTML5 based development project, but this is not considered a specific goal of the project.
 
-The tools are too specific for user interaction in a web browser, but if needed, they coud be used with any javascript environment that supports the DOM such as Phantom in node.js.
+The tools are too specific for user interaction in a web browser, but if needed, they could be used with any javascript environment that supports the DOM such as [PhantomJS](http://phantomjs.org) with node.js applications.
 
 ##Design considerations
 * Each javascript file shall be independient from each other.
