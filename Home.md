@@ -11,3 +11,6 @@ The tools are too specific for user interaction in a web browser, but if needed,
 * All tools shall be additive and work properly if used in the same application.
 * Each javascript file must be contained in a closure to avoid polluting the namespace.
 * The tools must work properly on any standards compliant browser. Supporting legacy browsers is not to be pursued.
+
+##Contributions
+Everyone's invited to contribute with code, suggestions, bug reports or feature requests. Although it is not required by the license, it would be nice to know real use cases of this tools and when possible, to link them from this wiki.
