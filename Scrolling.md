@@ -1,3 +1,3 @@
 Smooth scrolling effect could be achieved with proper CSS utilization given that modern browsers rely on asynchronous scrolling and javascript math adjustment could lag from actual objects display. There is a good coverage here: (https://developer.mozilla.org/en-US/docs/Mozilla/Performance/Scroll-linked_effects)
 
-Dynamize implements table header fixing using CSS and dividing the table inside a div element into two consecutive tables, one for the fixed header and the other for the rows that will scroll.
+Dynamize implements table header fixing using CSS and dividing the table inside a div element into two consecutive tables, one for the fixed header and the other for the rows that are going to scroll.
